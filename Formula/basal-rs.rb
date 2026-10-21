@@ -3,8 +3,8 @@
 class BasalRs < Formula
   desc "Rust runtime of the Basal decision models (TypeSafe System One API, Metal)"
   homepage "https://github.com/itsoltech/basal-rs"
-  url "https://github.com/itsoltech/basal-rs/releases/download/v0.1.12/basal-0.1.12-aarch64-apple-darwin.tar.gz"
-  sha256 "e5281856a34c0b3ffcb631dc950d84b745321ffc1e70267e1f217d2553b83c90"
+  url "https://github.com/itsoltech/basal-rs/releases/download/v0.1.13/basal-0.1.13-aarch64-apple-darwin.tar.gz"
+  sha256 "d997c8ef3bfc5900425cda91f03e1eea3b42e836fb72f789476a5f00754993d3"
   license "Apache-2.0"
 
   depends_on arch: :arm64
