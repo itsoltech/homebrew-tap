@@ -3,8 +3,8 @@
 class BasalRs < Formula
   desc "Rust runtime of the Basal decision models (TypeSafe System One API, Metal)"
   homepage "https://github.com/itsoltech/basal-rs"
-  url "https://github.com/itsoltech/basal-rs/releases/download/v0.1.18/basal-0.1.18-aarch64-apple-darwin.tar.gz"
-  sha256 "d632f782154511041af1c10439d23e7382d790a3a7e2ed23dc01ca3c1e6d941e"
+  url "https://github.com/itsoltech/basal-rs/releases/download/v0.1.19/basal-0.1.19-aarch64-apple-darwin.tar.gz"
+  sha256 "a1bf27ebe10388e27031dfffebea3c542f4467b2709ee126684a300b898bec34"
   license "Apache-2.0"
 
   depends_on arch: :arm64
@@ -17,7 +17,7 @@ class BasalRs < Formula
 
   def caveats
     <<~EOS
-      Check the machine and start the server (basal-1.5-4.5B is downloaded at the first start):
+      Check the machine and start the server (basal-2.0-4.5B is downloaded at the first start):
         basal doctor
         basal serve                  # or: basal serve --model mini|4.5B|max|owner/name@revision
       As a background service:
